@@ -114,8 +114,8 @@
                     "sources": [
                         {
                             "type": "archive",
-                            "url": "https://download.libvirt.org/libvirt-12.9.0.tar.xz",
-                            "sha256": "dcf579d8a949f4cbf56820529d48f200382a48ea12855ffded7c16a189353cd7"
+                            "url": "https://download.libvirt.org/libvirt-12.10.0.tar.xz",
+                            "sha256": "1971a88810afa93f9b82699e6c4a948664edef5aa91b19f1ffacb98b7093c588"
                         },
                         {
                             "type": "patch",
@@ -245,8 +245,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.qemu.org/qemu-11.1.3.tar.xz",
-                    "sha256": "5a8289c7940dc77d3873c81a6c29ba3afe1446fc9d36e77fa1658cdbecb84b22"
+                    "url": "https://download.qemu.org/qemu-11.1.4.tar.xz",
+                    "sha256": "2ec793f6eb71425797906837e05f7539df2ba580810d5bcfcbb06f2dc9b07458"
                 }
             ],
             "modules": [
@@ -256,8 +256,8 @@
                     "sources": [
                         {
                             "type": "archive",
-                            "url": "https://gitlab.freedesktop.org/slirp/libslirp/-/archive/v4.9.7/libslirp-v4.9.7.tar.gz",
-                            "sha256": "d2567fa06a6357c7755d61c67293b2c0bf069b3f2173bde6b76cf768529a1938"
+                            "url": "https://gitlab.freedesktop.org/slirp/libslirp/-/archive/v4.9.8/libslirp-v4.9.8.tar.gz",
+                            "sha256": "8e6419aba575d9b35a188ae3c1f2c4ba5140469100823561122bd890e5b94bae"
                         }
                     ]
                 },
@@ -295,8 +295,8 @@
                             "sources": [
                                 {
                                     "type": "file",
-                                    "url": "https://files.pythonhosted.org/packages/05/8e/961c0007c59b8dd7729d542c61a4d537767a59645b82a0b521206e1e25c2/pyyaml-6.0.3.tar.gz",
-                                    "sha256": "d76623373421df22fb4cf8817020cbb7ef15c725b9d5e45f17e189bfc384190f"
+                                    "url": "https://files.pythonhosted.org/packages/76/b8/c0b780928e2fb1c87e9e375818c6f121da2398b071012d1747be300b83f4/pyyaml-6.0.4.tar.gz",
+                                    "sha256": "e24bf71af8a432d7808fabff134d38dfe16d3cbb41f2873bb4b1e42422de0a1a"
                                 }
                             ]
                         }
