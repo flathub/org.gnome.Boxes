@@ -471,8 +471,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.gnome.org/sources/gnome-boxes/50/gnome-boxes-50.0.tar.xz",
-                    "sha256": "fd6a5de18d1090946ca99f1f5a34aa3e15dc8183f6a72226e8d1504a13672d67",
+                    "url": "https://download.gnome.org/sources/gnome-boxes/50/gnome-boxes-50.1.tar.xz",
+                    "sha256": "e4949fdcbbd5b004bb0eea6c340b4aef41876b60e98bd84779366f3ad3a0677b",
                     "x-checker-data": {
                         "is-important": true,
                         "type": "gnome",
